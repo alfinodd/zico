@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Tahu Penyet</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; padding:0; background:#fdfdfd; color:#333;}
+    header {background:#c0392b; color:white; padding:1rem; text-align:center;}
+    nav a {color:white; margin:0 10px; text-decoration:none;}
+    .container {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; padding:20px;}
+    .card {background:white; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1); padding:10px; text-align:center;}
+    .card img {width:100%; height:180px; object-fit:cover; border-radius:6px;}
+    .price {color:#c0392b; font-weight:bold;}
+    footer {background:#333; color:white; text-align:center; padding:1rem; margin-top:20px;}
+    table {width:100%; border-collapse:collapse; margin-top:10px;}
+    table, th, td {border:1px solid #ccc;}
+    th, td {padding:8px; text-align:left;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍲 Toko Tahu Penyet</h1>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#menu">Menu</a>
+      <a href="#tentang">Tentang Kami</a>
+    </nav>
+  </header>
+
+  <section id="beranda" style="padding:20px; text-align:center;">
+    <h2>Selamat Datang</h2>
+    <p>Nikmati tahu penyet gurih, pedas, dan nikmat khas nusantara dengan harga ramah di kantong!</p>
+    <p><strong>Apa itu Tahu Penyet?</strong> Tahu penyet adalah hidangan populer Indonesia berupa tahu goreng yang dipenyet (ditekan) bersama sambal ulek pedas, sehingga sambalnya meresap ke dalam tahu. Hidangan ini terkenal dengan rasa gurih, pedas, dan sederhana namun sangat nikmat.</p>
+    <p><strong>Asal Usul:</strong> Tahu penyet berasal dari Jawa Timur, terutama Surabaya dan sekitarnya. Kata "penyet" dalam bahasa Jawa berarti "ditekan" atau "dilumatkan". Awalnya, tahu penyet disajikan di warung-warung sederhana bersama lalapan dan nasi hangat. Seiring waktu, variasinya berkembang, seperti tahu penyet ayam, tempe penyet, hingga ikan penyet, namun ciri khasnya tetap sama yaitu sambal ulek segar yang ditumbuk langsung di cobek.</p>
+    <p>Tahu penyet kini menjadi salah satu makanan khas nusantara yang banyak dicari, baik di warung kaki lima maupun restoran modern, karena rasanya yang autentik, pedas menggugah selera, dan harganya yang terjangkau.</p>
+  </section>
+
+  <section id="resep" style="padding:20px;">
+    <h2>Resep Tahu Penyet</h2>
+    <h3>Bahan-bahan:</h3>
+    <ul>
+      <li>5 buah tahu putih, potong kotak lalu goreng hingga kecokelatan</li>
+      <li>5 siung bawang merah</li>
+      <li>3 siung bawang putih</li>
+      <li>10 buah cabai rawit merah (sesuai selera pedas)</li>
+      <li>3 buah cabai merah besar</li>
+      <li>1 buah tomat merah</li>
+      <li>1 sdt garam</li>
+      <li>1/2 sdt gula pasir</li>
+      <li>Minyak goreng secukupnya</li>
+      <li>Lalapan segar (timun, kol, kemangi) sebagai pelengkap</li>
+    </ul>
+
+    <h3>Langkah-langkah:</h3>
+    <ol>
+      <li>Goreng tahu hingga berwarna keemasan, tiriskan.</li>
+      <li>Tumis bawang merah, bawang putih, cabai rawit, cabai merah, dan tomat hingga layu.</li>
+      <li>Haluskan bumbu tumis di cobek atau ulekan, tambahkan garam dan gula, lalu koreksi rasa.</li>
+      <li>Penyet (tekan) tahu goreng di atas sambal hingga sambal meresap.</li>
+      <li>Sajikan dengan nasi hangat dan lalapan segar.</li>
+    </ol>
+  </section>
+
+  <section id="menu" class="container">
+  <div class="card">
+    <img src="images/tahu.jpg" alt="Tahu Penyet Original">
+    <h3>Tahu Penyet Original</h3>
+    <p>Tahu goreng renyah dengan sambal ulek pedas.</p>
+    <p class="price">Rp15.000 / porsi</p>
+  </div>
+</section>
+
+<style>
+  /* Section agar isi di tengah secara horizontal, tapi gak terlalu tinggi */
+  #menu.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0; /* jarak atas bawah */
+  }
+
+  /* Kotak menu */
+  .card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 16px;
+    text-align: center;
+    width: 250px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+
+  .card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+
+  .card h3 {
+    margin: 6px 0;
+    font-size: 18px;
+    color: #333;
+  }
+
+  .card p {
+    margin: 4px 0;
+    color: #555;
+    font-size: 14px;
+  }
+
+  .price {
+    font-weight: bold;
+    color: #e74c3c;
+  }
+</style>
+
+
+
+  <section id="tentang" style="padding:20px;">
+    <h2>Tentang Kami</h2>
+    <p>Toko Tahu Penyet hadir untuk memberikan cita rasa autentik tahu penyet khas Indonesia. Kami selalu menggunakan bahan segar dan bumbu tradisional.</p>
+    <table>
+      <tr><th>Alamat</th><td>Jl. Kenangan No. 10, Jakarta</td></tr>
+      <tr><th>Jam Buka</th><td>10.00 - 22.00 WIB</td></tr>
+      <tr><th>Kontak</th><td>0812-3456-7890</td></tr>
+    </table>
+  </section>
+
+  <section id="kontak" style="padding:20px; text-align:center;">
+    <h2>Hubungi Kami</h2>
+    <p>Ingin pesan atau tanya-tanya? Klik tombol di bawah untuk langsung chat via WhatsApp!</p>
+    <a href="https://wa.me/6281234567890" target="_blank" style="background:#25D366; color:white; padding:10px 20px; border-radius:5px; text-decoration:none; font-weight:bold;">💬 Chat WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Toko Tahu Penyet. Semua Hak Dilindungi.</p>
+  </footer>
+</body>
+</html>
